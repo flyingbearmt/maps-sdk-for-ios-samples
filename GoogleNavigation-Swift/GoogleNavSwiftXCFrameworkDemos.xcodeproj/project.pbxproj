@@ -133,7 +133,6 @@
 			children = (
 				4FE059D982007E9FBCD283F5 /* Pods-GoogleNavSwiftXCFrameworkDemos.default.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -163,14 +162,14 @@
 		A881143985DFC468E50E55CD /* Source */ = {
 			isa = PBXGroup;
 			children = (
-				C7507AD6121FCBA13885B9A8 /* Images */,
+				C7507AD6121FCBA13885B9A8 /* Resources/Images */,
 				8A23E6011C6A2E32B082EA0B /* Swift */,
 			);
 			name = Source;
 			path = GoogleNavSwiftXCFrameworkDemos;
 			sourceTree = "<group>";
 		};
-		C7507AD6121FCBA13885B9A8 /* Images */ = {
+		C7507AD6121FCBA13885B9A8 /* Resources/Images */ = {
 			isa = PBXGroup;
 			children = (
 				F707B406E5F6163D4F9A91B4 /* sdkdemos_icon-72.png */,
@@ -209,6 +208,11 @@
 		499F56441D31C984A692DB05 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
+				TargetAttributes = {
+					735052D3B39A21499AC5D736 = {
+						DevelopmentTeam = GVWJLV397Y;
+					};
+				};
 			};
 			buildConfigurationList = BB9913567830DF504254BD54 /* Build configuration list for PBXProject "GoogleNavSwiftXCFrameworkDemos" */;
 			compatibilityVersion = "Xcode 3.2";
@@ -324,6 +328,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = GVWJLV397Y;
 				INFOPLIST_FILE = ./GoogleNavSwiftXCFrameworkDemos/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LIBRARY_SEARCH_PATHS = (

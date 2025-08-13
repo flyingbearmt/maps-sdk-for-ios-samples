@@ -17,5 +17,4 @@
 // See documentation on getting an API Key for your API Project here:
 // https://developers.google.com/maps/documentation/ios/start#get-key
 
-#error("Register for API Key and insert here. Then delete this line.")
-let apiKey = ""
+let apiKey = "AIzaSyBeKGmB0tMc_vPw4DQrC5NjOOpvVAkf5M4"
